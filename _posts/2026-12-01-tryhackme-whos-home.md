@@ -281,7 +281,7 @@ _Cuenta deshabilitada correctamente y flag obtenida_
 
 | Pregunta | Respuesta |
 |---|---|
-| ¿Quién es el Employee of the Month? | `[COMPLETAR]` |
+| ¿Quién es el Employee of the Month? | `Vihari` |
 | ¿Quién es el nuevo intern? | `Buzz` |
 | ¿Cuál es la flag que recibes tras deshabilitar la cuenta del impostor? | `THM{b3tt1_d4ngs_l0ck3d_0ut}` |
 
