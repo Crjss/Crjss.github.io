@@ -1,6 +1,6 @@
 ---
 title: "Key under the mat - Advent of Cyber 2026 (Día 2)"
-date: 2026-12-04 10:00:00 -0400
+date: 2026-12-04 09:00:00 -0400
 description: "Análisis de por qué fallan las contraseñas débiles y cómo se corrigen: ataques de diccionario, ingeniería social a partir de perfiles públicos, credential stuffing, gestores de contraseñas y MFA, resueltos con el minijuego PassSec."
 categories: [TryHackMe, Advent of Cyber 2026]
 tags: [tryhackme, advent-of-cyber, passwords, credential-stuffing, mfa, password-manager, osint, facil]
