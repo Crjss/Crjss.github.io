@@ -17,7 +17,7 @@ tags: [misc, phishing, osint, acortador-de-enlaces, url-encoding, homoglifo, muy
 
 ## Contexto del reto
 
-El reto abre el calendario de adviento de Tropical Hunters con una escena navideña bastante realista, aunque con un trasfondo muy actual: una campaña de phishing por SMS.
+El reto abre el calendario de adviento de Tropical Hunters con una escena navideña bastante realista, aunque con un trasfondo muy actual: una campaña de phishing por SMS. 
 
 > —¡Sloty, qué dicha que llegaste! —dice Chispa, con el café temblándole en la mano—. Anoche Papá Noel salió a probar el trineo y no ha vuelto. Y como si fuera poco, a medio taller le llegó un mensaje diciendo que su aguinaldo está retenido y que lo confirmen en un enlacito corto.
 >
